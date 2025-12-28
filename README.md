@@ -64,4 +64,4 @@ Implemented migrations:
 ---
 
 ## API Documentation
-After starting the server, interactive API documentation is available at:
+After starting the server, interactive API documentation is available at:http://127.0.0.1:8000/docs
