@@ -1,8 +1,8 @@
 from alembic import op
 import sqlalchemy as sa
 
-revision = '7487aceeb57f'
-down_revision = '36142ee41b37'
+revision = '7487aceeb57f' #id текущей миграции
+down_revision = '36142ee41b37' #предыдущая миграция
 branch_labels = None
 depends_on = None
 
@@ -24,3 +24,7 @@ def upgrade():
 def downgrade():
     op.execute("DROP INDEX IF EXISTS idx_medicine_name_trgm")
     op.execute("DROP INDEX IF EXISTS idx_medicine_extra_info_gin")
+
+
+#каждый файл в versions это одна миграция(пошаговое
+#изменение структуры БД ) базы данных

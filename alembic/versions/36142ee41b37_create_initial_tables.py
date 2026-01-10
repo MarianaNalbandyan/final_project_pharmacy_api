@@ -1,8 +1,6 @@
 """create initial tables
 
 Revision ID: 36142ee41b37
-Revises: 
-Create Date: 2025-12-24 08:28:54.714736
 
 """
 from typing import Sequence, Union
